@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Padocaria & Co | Café e padaria artesanal em Jaraguá do Sul</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Bricolage+Grotesque:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--v:#4a1226;--r:#a8294f;--s:#8fa68a;--c:#f8efe2;--m:#e6b658;--t:#2a1219}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 'Bricolage Grotesque',sans-serif;background:var(--c);color:var(--t);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Fraunces,serif;line-height:1.08;font-weight:700}
+.w{padding:64px 22px;max-width:1100px;margin:0 auto}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:14px}
+.btn,[data-btn]{display:inline-block;background:var(--m);color:var(--v);font-weight:600;padding:14px 24px;border-radius:4px;text-decoration:none}
+.dk{background:var(--v);color:var(--c)} .dk .eyebrow{color:var(--m)}
+.lt .eyebrow{color:var(--r)}
+nav{position:sticky;top:0;z-index:5;background:var(--v);color:var(--c);display:flex;justify-content:space-between;align-items:center;padding:10px 22px}
+nav b{font-family:Fraunces,serif;font-size:19px} nav a[data-btn]{padding:9px 16px;font-size:15px}
+.top{background:var(--v);color:var(--c)}
+.top .ph{aspect-ratio:1/1;overflow:hidden} .top .ph img{width:100%;height:100%;object-fit:cover}
+.top .tt{padding:36px 22px 56px;max-width:640px}
+.top h1{font-size:clamp(40px,11vw,76px);margin-bottom:18px} .top h1 em{color:var(--m)}
+.top p{margin-bottom:26px;font-size:18px}
+.nota{background:var(--s);color:var(--v);text-align:center;padding:26px 22px;font-family:Fraunces,serif;font-size:22px} .nota b{font-size:44px;display:block}
+.sec-h{font-size:clamp(32px,8vw,52px);margin-bottom:12px} .sub{margin-bottom:34px;max-width:560px}
+.it{background:#fff;border-radius:4px;overflow:hidden;margin-bottom:26px;box-shadow:0 2px 0 rgba(74,18,38,.12)}
+.it .pic{aspect-ratio:4/5;overflow:hidden} .it .pic img{width:100%;height:100%;object-fit:cover}
+.it .tx{padding:20px 20px 26px} .it h3{font-size:27px;margin-bottom:8px} .it p{margin-bottom:18px}
+.frase{background:var(--r);color:var(--c);text-align:center} .frase p{font-family:Fraunces,serif;font-size:clamp(28px,7.5vw,48px);line-height:1.18;max-width:760px;margin:0 auto;font-weight:500}
+.oc{display:grid;gap:18px} .oc div{border-top:3px solid var(--m);padding-top:14px} .oc h3{font-size:24px;margin-bottom:6px}
+.casa .pic{margin:0 0 20px;aspect-ratio:4/5;overflow:hidden;border-radius:4px} .casa .pic img{width:100%;height:100%;object-fit:cover}
+.gal{display:grid;gap:14px} .gal .pic{aspect-ratio:4/5;overflow:hidden;border-radius:4px} .gal img{width:100%;height:100%;object-fit:cover}
+.dep blockquote{border-left:3px solid var(--m);padding:4px 0 4px 18px;margin-bottom:28px;font-family:Fraunces,serif;font-size:22px;line-height:1.35;font-weight:500} .dep cite{display:block;font:600 14px 'Bricolage Grotesque';margin-top:8px;color:var(--m);font-style:normal}
+form{background:#fff;color:var(--t);padding:24px;border-radius:4px}
+fieldset{border:0;padding:0;display:grid;gap:8px;margin-bottom:16px} legend{font-family:Fraunces,serif;font-size:24px;margin-bottom:10px}
+fieldset label{display:block;padding:13px 14px;border:1.5px solid #d9c9b4;border-radius:4px}
+fieldset label input{margin-right:10px}
+fieldset label:has(input[type=checkbox]:checked){background:var(--v);color:var(--c);border-color:var(--v)}
+fieldset label:has(:focus-visible){outline:3px solid var(--m)}
+form input[type=text]{width:100%;padding:13px;border:1.5px solid #d9c9b4;border-radius:4px;font:inherit;margin:6px 0 16px}
+form [data-msg]{background:var(--c);padding:14px;border-radius:4px;margin-bottom:16px;font-size:15px}
+details{border-bottom:1px solid rgba(74,18,38,.25);padding:16px 0} summary{font-family:Fraunces,serif;font-size:21px;cursor:pointer;font-weight:500} details p{margin-top:10px}
+.hr dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px;margin:20px 0} .hr dt{font-weight:600}
+footer{background:#2a0a16;color:var(--c);padding:36px 22px 120px;text-align:center;font-size:15px}
+.fx{position:fixed;left:14px;right:14px;bottom:14px;z-index:6;text-align:center;transform:translateY(170%);transition:transform .3s;box-shadow:0 6px 20px rgba(0,0,0,.3)} .fx.on{transform:none}
+@media(min-width:800px){.top{display:grid;grid-template-columns:1fr 1fr;align-items:center}.top .ph{aspect-ratio:auto;height:100%;min-height:600px}.top .tt{padding:60px}
+.cat{display:grid;grid-template-columns:1fr 1fr;gap:26px}.it{margin:0}.oc{grid-template-columns:repeat(4,1fr)}.gal{grid-template-columns:1fr 1fr}.casa{display:grid;grid-template-columns:1fr 1fr;gap:20px}.fx{display:none}footer{padding-bottom:36px}}
+</style></head><body>
+<nav><b>Padocaria & Co</b><a data-btn data-botao-topo href="https://wa.me/5547984865446?text=Oi%2C%20Padocaria%20%26%20Co%21%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar</a></nav>
+<header class="top" data-cta-topo><div class="ph"><img src="img/folhados-topo.jpg" alt="Prato de folhados de açúcar"></div><div class="tt"><p class="eyebrow" data-abre="0" style="color:var(--m);font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600">Padaria artesanal e café · Jaraguá do Sul</p><h1 data-abre="1">Folhado quente, <em>café na mesa.</em></h1><p data-abre="2">Padocaria & Co, no Centro. Folhados, croissants, torradas e doces de vitrine para a pausa que você estava esperando.</p><div data-abre="3"><a data-btn href="https://wa.me/5547984865446?text=Oi%2C%20Padocaria%20%26%20Co%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></div></header>
+<div class="nota"><b>4,8</b>nota no Google, com 160 avaliações</div>
+<section class="lt"><div class="w"><p class="eyebrow">A vitrine</p><h2 class="sec-h">O que sai da cozinha</h2><p class="sub">Cinco para começar. Os valores e o que tem hoje a gente passa na conversa.</p><div class="cat"><article class="it"><div class="pic"><img src="img/folhados-item.jpg" alt="Folhados" loading="lazy"></div><div class="tx"><h3>Folhados</h3><p>Para dividir na mesa com o café. Um prato cheio, ainda quentinho.</p><a data-btn href="https://wa.me/5547984865446?text=Oi%2C%20Padocaria%20%26%20Co%21%20Vim%20pelo%20site%20e%20quero%20folhados.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it"><div class="pic"><img src="img/torrada.jpg" alt="Torrada com tomate" loading="lazy"></div><div class="tx"><h3>Torrada com tomate</h3><p>Para quem quer algo salgado e leve no meio da tarde.</p><a data-btn href="https://wa.me/5547984865446?text=Oi%2C%20Padocaria%20%26%20Co%21%20Vim%20pelo%20site%20e%20quero%20a%20torrada%20com%20tomate.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it"><div class="pic"><img src="img/croissant.jpg" alt="Croissant recheado" loading="lazy"></div><div class="tx"><h3>Croissant recheado</h3><p>Para o café da manhã que merece mais que um pão.</p><a data-btn href="https://wa.me/5547984865446?text=Oi%2C%20Padocaria%20%26%20Co%21%20Vim%20pelo%20site%20e%20quero%20o%20croissant%20recheado.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it"><div class="pic"><img src="img/cafe.jpg" alt="Café gelado" loading="lazy"></div><div class="tx"><h3>Café gelado</h3><p>Para esfriar a pausa do trabalho, em camadas.</p><a data-btn href="https://wa.me/5547984865446?text=Oi%2C%20Padocaria%20%26%20Co%21%20Vim%20pelo%20site%20e%20quero%20o%20caf%C3%A9%20gelado.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it"><div class="pic"><img src="img/doces.jpg" alt="Doces da vitrine" loading="lazy"></div><div class="tx"><h3>Doces da vitrine</h3><p>Para escolher olhando, e levar mais de um.</p><a data-btn href="https://wa.me/5547984865446?text=Oi%2C%20Padocaria%20%26%20Co%21%20Vim%20pelo%20site%20e%20quero%20doces%20da%20vitrine.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="frase"><div class="w"><p data-palavras>Tudo que está no balcão, bem fresquinho, pensado para você sentar e ficar um pouco mais.</p></div></section>
+<section class="lt"><div class="w"><p class="eyebrow">Quando passar por lá</p><h2 class="sec-h">Para cada pausa</h2><p class="sub">Alguns jeitos de aproveitar a casa.</p><div class="oc"><div><h3>Café da manhã</h3><p>Croissant recheado e um café antes de começar o dia.</p></div><div><h3>Pausa da tarde</h3><p>Torrada com tomate e café gelado, sem pressa.</p></div><div><h3>Encontro com amiga</h3><p>Uma mesa, um prato de folhados no meio e conversa.</p></div><div><h3>Para levar algo doce</h3><p>Escolha na vitrine e leve para quem está em casa.</p></div></div></div></section>
+<section class="dk casa"><div class="w"><p class="eyebrow">A casa</p><h2 class="sec-h">Rua Fritz Hasse, 30</h2><p class="sub">No Centro de Jaraguá do Sul, com mesas na varanda e a vitrine logo na entrada.</p><div class="casa"><div class="pic" data-entra="foto"><img src="img/terraco.jpg" alt="Varanda da Padocaria & Co" loading="lazy"></div><div class="pic" data-entra="foto"><img src="img/fachada.jpg" alt="Fachada da Padocaria & Co na Rua Fritz Hasse" loading="lazy"></div></div></div></section>
+<section class="lt"><div class="w"><p class="eyebrow">Galeria</p><h2 class="sec-h">Um olhar mais de perto</h2><div class="gal"><div class="pic"><img src="img/croissant-detalhe.jpg" alt="Croissant recheado" loading="lazy"></div><div class="pic"><img src="img/vitrine.jpg" alt="Vitrine de doces" loading="lazy"></div></div></div></section>
+<section class="dk dep"><div class="w"><p class="eyebrow">Quem deu 5 estrelas</p><h2 class="sec-h">Quem já foi</h2><br><blockquote>Que local aconchegante e com uma bela decoração! Atendimento muito bom e os itens que solicitamos para comer estavam uma delícia! Parabéns pelo empreendimento!<cite>Juliana M. · no Google</cite></blockquote><blockquote>Adorei meu café, lugar lindo com anexo a loja. As meninas do café são gentis e a proprietária do espaço/loja também!<cite>Millena H. · no Google</cite></blockquote><blockquote>Um lugar lindo, aconchegante e delicioso, o café delícioso e a brusqueta super crocante!! Super recomendo e com certeza voltarei mais vezes!!<cite>Sandra D. · no Google</cite></blockquote></div></section>
+<section class="lt"><div class="w"><p class="eyebrow">Monte o seu pedido</p><h2 class="sec-h">Escolha e mande</h2><p class="sub">Marque o que quer, a gente recebe a mensagem pronta no WhatsApp.</p>
+<form data-pedido="5547984865446" data-oi="Oi, Padocaria & Co! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="folhados" checked>folhados</label><label><input type="checkbox" value="torrada com tomate">torrada com tomate</label><label><input type="checkbox" value="croissant recheado">croissant recheado</label><label><input type="checkbox" value="café gelado">café gelado</label><label><input type="checkbox" value="doces da vitrine">doces da vitrine</label></fieldset><label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"><p data-msg aria-live="polite">Oi, Padocaria & Co! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia href="https://wa.me/5547984865446" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="lt" style="background:#f0e2cf"><div class="w"><p class="eyebrow">Dúvidas</p><h2 class="sec-h">Antes de chamar</h2><br>
+<details><summary>Como faço para pedir?</summary><p>Marque os itens acima e envie a mensagem pelo WhatsApp, ou chame direto.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp: os valores a gente passa na conversa.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De terça a sábado, das 8h30 às 18h30. Domingo e segunda fechado.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Sim: Rua Fritz Hasse, 30, Centro, Jaraguá do Sul.</p></details></div></section>
+<section class="dk hr"><div class="w"><p class="eyebrow">Horário e endereço</p><h2 class="sec-h">Venha tomar um café</h2><dl><dt>Terça a sábado</dt><dd>8h30 às 18h30</dd><dt>Domingo e segunda</dt><dd>Fechado</dd><dt>Endereço</dt><dd>R. Fritz Hasse, 30, Centro, Jaraguá do Sul - SC</dd></dl><a data-btn href="https://wa.me/5547984865446?text=Oi%2C%20Padocaria%20%26%20Co%21%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+<footer>Padocaria & Co · Jaraguá do Sul - SC</footer>
+<a data-btn class="fx" id="fx" href="https://wa.me/5547984865446?text=Oi%2C%20Padocaria%20%26%20Co%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
